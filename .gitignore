@@ -1,0 +1,16 @@
+﻿# Local secrets & environment
+config.local.php
+.env
+.env.*
+
+# Backups, logs & uploads
+*.sql
+*.log
+storage/
+uploads/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
